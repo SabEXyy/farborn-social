@@ -1,0 +1,10 @@
+{
+  "name": "farborn-social",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FARBORN // SIGNAL — Full-Stack Social Media & Community Platform (Capstone Project 6)",
+  "scripts": {
+    "build": "npm install --prefix server && npm install --prefix client && npm run build --prefix client",
+    "start": "npm start --prefix server"
+  }
+}
