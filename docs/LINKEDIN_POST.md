@@ -26,7 +26,7 @@ Built as part of my **BCA (Cyber Security)** coursework at **K.R. Mangalam Unive
 ### 🔐 Security Highlights (Cyber Security Focus)
 As a Cyber Security student, I made sure authorization isn't just hidden in the UI—every admin and ownership action is strictly enforced on backend routes (`requireRole('admin')`, JWT verification, suspended-account checks, MIME/size-validated uploads, and password hashing).
 
-🔗 **GitHub Repository**: `<YOUR_GITHUB_URL>`
+🔗 **GitHub Repository**: https://github.com/SabEXyy/farborn-social
 🌐 **Live Deployment**: `<YOUR_LIVE_URL>`
 🎥 **2-Minute Demo Video**: `<YOUR_VIDEO_URL>`
 
