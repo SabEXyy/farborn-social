@@ -2,6 +2,8 @@
 
 **Author**: Shourya (Roll No: `2501660027`)  
 **Programme**: BCA (Cyber Security), School of Engineering & Technology (SOET), K.R. Mangalam University, Gurugram  
+**Live Deployment**: https://farborn-signal.onrender.com  
+**GitHub Repository**: https://github.com/SabEXyy/farborn-social  
 
 A full-stack **Social Media & Community Platform** built with **React, Tailwind CSS, Node.js, Express, and MongoDB/Mongoose**, styled after the **Farborn** cyber-brutalist & sci-fi telemetry editorial aesthetic.
 
