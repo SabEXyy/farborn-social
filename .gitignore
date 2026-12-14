@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+client/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Uploaded local media (keep directory and seed SVGs)
+server/uploads/*
+!server/uploads/.gitkeep
+!server/uploads/seed-*.svg
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
