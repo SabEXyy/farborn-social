@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <rect width="1200" height="720" fill="#FCFFF9"/>
+  <rect x="48" y="48" width="1104" height="624" fill="none" stroke="#000000" stroke-width="2"/>
+  <rect x="88" y="100" width="460" height="520" fill="#000000"/>
+  <rect x="580" y="100" width="532" height="240" fill="#2C3E2D"/>
+  <rect x="580" y="370" width="532" height="250" fill="#F2F2F2" stroke="#000000" stroke-width="1"/>
+  <rect x="120" y="140" width="12" height="12" fill="#00FF85"/>
+  <rect x="140" y="140" width="12" height="12" fill="#00FF85"/>
+  <rect x="160" y="140" width="12" height="12" fill="#FCFFF9"/>
+  <text x="120" y="340" fill="#FCFFF9" font-family="monospace" font-size="44" font-weight="bold">0PX // GLASS</text>
+  <text x="120" y="390" fill="#00FF85" font-family="monospace" font-size="18">BACKDROP-FILTER: BLUR(18PX)</text>
+  <text x="615" y="210" fill="#FFFFFF" font-family="monospace" font-size="24">[ --COLOR-ACCENT : #2C3E2D ]</text>
+  <text x="615" y="490" fill="#0A0A0A" font-family="monospace" font-size="22">[ --COLOR-BG : #FCFFF9 ]</text>
+</svg>

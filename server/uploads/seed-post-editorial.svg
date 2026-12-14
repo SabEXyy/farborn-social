@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <rect width="1200" height="720" fill="#000000"/>
+  <rect x="440" y="60" width="320" height="44" fill="#FCFFF9"/>
+  <ellipse cx="600" cy="640" rx="280" ry="38" fill="#FCFFF9" opacity="0.9"/>
+  <path d="M560 220 L640 220 L680 390 L650 580 L615 580 L600 430 L585 580 L550 580 L520 390 Z" fill="#1A1A1A" stroke="#FCFFF9" stroke-width="2"/>
+  <circle cx="600" cy="180" r="34" fill="#141414" stroke="#FCFFF9" stroke-width="2"/>
+  <line x1="60" y1="0" x2="60" y2="720" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <line x1="1140" y1="0" x2="1140" y2="720" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="80" y="75" fill="#FCFFF9" font-family="monospace" font-size="18">[ SIGNAL RECEIVED : TIME FRACTURED ]</text>
+  <text x="80" y="660" fill="#00FF85" font-family="monospace" font-size="16">CH-28 // OVERHEAD RIG 01 // LATENCY 01 MS</text>
+  <text x="920" y="660" fill="#FCFFF9" font-family="monospace" font-size="16">01000110 = 01010000</text>
+</svg>

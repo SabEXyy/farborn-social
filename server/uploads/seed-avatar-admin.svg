@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <rect width="160" height="160" fill="#000000"/>
+  <rect x="18" y="18" width="124" height="124" fill="none" stroke="#00FF85" stroke-width="4"/>
+  <text x="80" y="95" text-anchor="middle" fill="#FCFFF9" font-family="monospace" font-size="42" font-weight="bold">MOD</text>
+</svg>
